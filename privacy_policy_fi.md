@@ -1,6 +1,6 @@
 # Tietosuojakäytäntö
 
-*9. marraskuuta 2026*
+*4. joulukuuta 2026*
 
 Tämä tietosuojakäytäntö kertoo, miten henkilötietoja käsitellään, kun käytät What's the Word? -mobiilisovellusta ("Sovellus").
 
@@ -23,6 +23,7 @@ Sovellus käyttää seuraavia palveluja, jotka käsittelevät esimerkiksi laitet
 - **Unity Ads** — näyttää mainoksia Unity LevelPlayn kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Unityn tietosuojakäytäntö](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — näyttää mainoksia Unity LevelPlayn kautta. Kerää mainostunnisteen, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Liftoffin tietosuojakäytäntö](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — näyttää mainoksia Unity LevelPlayn kautta. Kerää mainostunnisteen, IP-osoitteen ja siitä päätellyn likimääräisen sijainnin, laitetietoja, tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa. [Panglen tietosuojakäytäntö](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Sveitsi) — näyttää mainoksia Unity LevelPlayn kautta. Kerää mainostunnisteen, IP-osoitteen, laitetietoja (mukaan lukien matkapuhelinoperaattorin), tietoa mainosvuorovaikutuksista sekä SDK-diagnostiikkaa, mukaan lukien oman SDK:nsa kaatumisraportit (Yandex AppMetrica). [Yandex Adsin tietosuojakäytäntö](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **Google User Messaging Platform** — näyttää suostumuslomakkeen siellä, missä sitä edellytetään, ja tallentaa valintasi laitteellesi. Selvittääkseen, koskeeko lomake sinua, Google käsittelee IP-osoitettasi ja laitetietojasi. [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
 - **Game Center (Apple) / Google Play Pelit** — tulostaulukot ja saavutukset. Jos olet kirjautunut sisään, Apple tai Google käsittelee pelaajatunnistettasi, pelaajanimeäsi, tuloksiasi ja saavutuksiasi omien ehtojensa mukaisesti. [Applen tietosuojakäytäntö](https://www.apple.com/legal/privacy/) · [Googlen tietosuojakäytäntö](https://policies.google.com/privacy)
 - **App Store / Google Play** — käsittelevät "Poista mainokset" -sovelluksen sisäisen oston. Saamme vain vahvistuksen ostosta, emme koskaan maksutietojasi.
@@ -55,7 +56,7 @@ iOS-laitteilla personoidut mainokset edellyttävät lisäksi lupaasi App Trackin
 
 ## Tietojen siirrot
 
-Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Apple, Unity, Liftoff) sekä Singaporessa ja Yhdysvalloissa (Pangle), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
+Osa edellä mainituista palveluista käsittelee tietoja Euroopan talousalueen ulkopuolella, erityisesti Yhdysvalloissa (Google, Apple, Unity, Liftoff) sekä Singaporessa ja Yhdysvalloissa (Pangle) sekä Sveitsissä ja Venäjällä (Yandex), ja niiden konserniyhtiöt ja palveluntarjoajat voivat käsitellä tietoja muista maista käsin. Siirrot perustuvat EU:n ja Yhdysvaltojen väliseen tietosuojakehykseen (EU–US Data Privacy Framework), jos vastaanottaja on sertifioitu sen mukaisesti, tai Euroopan komission vakiosopimuslausekkeisiin.
 
 ## Säilytysajat
 

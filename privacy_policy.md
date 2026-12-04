@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: November 9, 2026*
+*Last updated: December 4, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the What's the Word? mobile app ("the App").
 
@@ -23,6 +23,7 @@ The App uses the following services, which process data such as device identifie
 - **Unity Ads** — serves ads through Unity LevelPlay. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
 - **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
 - **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
+- **Yandex Ads** (Yandex Europe AG, Switzerland) — serves ads through Unity LevelPlay. Collects advertising ID, IP address, device information (including mobile operator), ad interactions and SDK diagnostics, including crash reports of its own SDK (Yandex AppMetrica). [Yandex Ads Privacy Policy](https://yandex.com/legal/international_ads_privacy_policy/en/)
 - **Google User Messaging Platform** — shows the consent form where it is required and stores your choices on your device. To decide whether the form applies, Google processes your IP address and device information. [Google Privacy Policy](https://policies.google.com/privacy)
 - **Game Center (Apple) / Google Play Games** — leaderboards and achievements. If you are signed in, your player ID, player name, scores and achievements are processed by Apple or Google under their own terms. [Apple Privacy Policy](https://www.apple.com/legal/privacy/) · [Google Privacy Policy](https://policies.google.com/privacy)
 - **App Store / Google Play** — process the "Remove Ads" in-app purchase. We receive only a confirmation of the purchase, never your payment details.
@@ -55,7 +56,7 @@ On iOS, personalised ads also require your permission through App Tracking Trans
 
 ## International Transfers
 
-Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Apple, Unity, Liftoff) and in Singapore and the United States (Pangle), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
+Some of the services above process data outside the European Economic Area, in particular in the United States (Google, Apple, Unity, Liftoff) and in Singapore and the United States (Pangle) and in Switzerland and Russia (Yandex), and their group companies and service providers may access data from other countries. Such transfers rely on the EU–US Data Privacy Framework where the recipient is certified under it, or on the European Commission's Standard Contractual Clauses.
 
 ## Retention
 
