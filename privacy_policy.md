@@ -1,6 +1,6 @@
 # Privacy Policy
 
-*Last updated: December 17, 2026*
+*Last updated: December 22, 2026*
 
 This Privacy Policy explains how personal data is processed when you use the What's the Word? mobile app ("the App").
 
@@ -8,7 +8,7 @@ This Privacy Policy explains how personal data is processed when you use the Wha
 
 The controller responsible for processing your personal data is:
 
-**AlexJKL Oy** (Finland)
+**AlexJKL Oy** (Finland)  
 Email: [support@alexjkl.fi](mailto:support@alexjkl.fi)
 
 ## Data Stored on Your Device
@@ -19,22 +19,25 @@ The App does not require an account and stores your game progress, statistics an
 
 The App uses the following services, which process data such as device identifiers (advertising ID, installation ID), IP address, device and OS information, and app or ad interactions:
 
-- **Unity LevelPlay** (Unity Technologies) — ad mediation: selects which ad network serves each ad and measures ads. Collects advertising ID, IP address, device information, ad interactions (clicks, impressions, which ads you have seen) and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
-- **Unity Ads** — serves ads through Unity LevelPlay. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
-- **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
-- **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
-- **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — serves ads through Unity LevelPlay. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [InMobi Privacy Policy](https://advertising.inmobi.com/privacy-policy)
-- **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — serves ads through Unity LevelPlay. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [BIGO Ads Privacy Policy](https://www.bigossp.com/agreement/privacyPolicy)
-- **Yandex Ads** (Yandex Europe AG, Switzerland) — serves ads through Unity LevelPlay. Collects advertising ID, IP address, device information (including mobile operator), ad interactions and SDK diagnostics, including crash reports of its own SDK (Yandex AppMetrica). [Yandex Ads Privacy Policy](https://yandex.com/legal/international_ads_privacy_policy/en/)
-- **Google User Messaging Platform** — shows the consent form where it is required and stores your choices on your device. To decide whether the form applies, Google processes your IP address and device information. [Google Privacy Policy](https://policies.google.com/privacy)
+- **Unity LevelPlay** (Unity Technologies) — ad mediation: selects which ad network serves each ad and measures ads. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
+- **Google AdMob** — serves and measures ads. Collects advertising ID, device information, ad interactions (clicks, impressions, which ads you have seen) and SDK diagnostics. [Google Privacy Policy](https://policies.google.com/privacy)
+- **Unity Ads** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Unity Privacy Policy](https://unity.com/legal/privacy-policy)
+- **Liftoff Monetize (Vungle)** — serves ads through Unity LevelPlay mediation. Collects advertising ID, device information, ad interactions and SDK diagnostics. [Liftoff Privacy Policy](https://liftoff.io/privacy-policy/)
+- **Pangle** (Bytedance Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [Pangle Privacy Policy](https://www.pangleglobal.com/privacy/enduser-en)
+- **InMobi** (InMobi Technology Services Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [InMobi Privacy Policy](https://advertising.inmobi.com/privacy-policy)
+- **BIGO Ads** (Empathy Technology Pte. Ltd., Singapore) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address and approximate location derived from it, device information, ad interactions and SDK diagnostics. [BIGO Ads Privacy Policy](https://www.bigossp.com/agreement/privacyPolicy)
+- **Yandex Ads** (Yandex Europe AG, Switzerland) — serves ads through Unity LevelPlay mediation. Collects advertising ID, IP address, device information (including mobile operator), ad interactions and SDK diagnostics, including crash reports of its own SDK (Yandex AppMetrica). [Yandex Ads Privacy Policy](https://yandex.com/legal/international_ads_privacy_policy/en/)
+- **Google User Messaging Platform** (Google) — shows the consent form and stores your choices. Processes device information, IP address and the choices you make. [Google Privacy Policy](https://policies.google.com/privacy)
 - **Game Center (Apple) / Google Play Games** — leaderboards and achievements. If you are signed in, your player ID, player name, scores and achievements are processed by Apple or Google under their own terms. [Apple Privacy Policy](https://www.apple.com/legal/privacy/) · [Google Privacy Policy](https://policies.google.com/privacy)
-- **App Store / Google Play** — process the "Remove Ads" in-app purchase. We receive only a confirmation of the purchase, never your payment details.
+- **App Store / Google Play** — process in-app purchases. We receive only a confirmation of the purchase, never your payment details.
 - **Firebase (Google)**:
   - *Crashlytics* — crash and error reports: stack traces, OS version, device model, installation identifier.
-  - *Analytics* — app usage events (for example, games started and completed, hints used, purchases) linked to an app instance identifier.
+  - *Analytics* — app usage events linked to an app instance identifier.
   - *Remote Config* — retrieves app configuration from Google's servers.
 
   [Google Privacy Policy](https://policies.google.com/privacy)
+
+When the App starts, it asks the **App Store** (Apple) or **Google Play** (Google) which version of the App is current, to tell you when an update is available. Like any request over the internet, this reveals your IP address and basic device information to the store; the App sends no identifiers with it. [Apple Privacy Policy](https://www.apple.com/legal/privacy/) · [Google Privacy Policy](https://policies.google.com/privacy)
 
 Ad networks act as independent controllers for the data they collect, or, where their terms provide so, as joint controllers with us (for example, Pangle under Art. 26 GDPR for certain processing). Their privacy policies linked above describe their processing in detail.
 
@@ -44,15 +47,18 @@ Ad networks act as independent controllers for the data they collect, or, where 
 |---|---|
 | Personalised ads | Your consent (Art. 6(1)(a)) |
 | Non-personalised ads and ad measurement | Your consent or our legitimate interest in funding the free version of the App (Art. 6(1)(a) or (f)), as shown in the consent form |
-| "Remove Ads" purchase | Performance of a contract with you (Art. 6(1)(b)) |
+| In-app purchases | Performance of a contract with you (Art. 6(1)(b)) |
 | Leaderboards and achievements | Our legitimate interest in offering these game features (Art. 6(1)(f)) |
 | Crash reporting and app configuration | Our legitimate interest in keeping the App stable and working correctly (Art. 6(1)(f)) |
 | Usage analytics | Our legitimate interest in understanding and improving the App (Art. 6(1)(f)) |
+| Telling you about updates | Our legitimate interest in keeping the App up to date (Art. 6(1)(f)) |
 | Answering your messages | Our legitimate interest in responding to you (Art. 6(1)(f)) |
 
 ## Your Consent Choices
 
 In the European Economic Area, the United Kingdom and Switzerland, the App asks for your consent through Google's consent form before personalised ads are shown. You can change or withdraw your consent at any time in the App under **Settings → Manage Consent**. Withdrawing consent does not affect processing carried out before the withdrawal.
+
+In some US states, you can use the same setting to opt out of the sale or sharing of your personal data for advertising.
 
 On iOS, personalised ads also require your permission through App Tracking Transparency, which you can change in the iOS Settings app.
 
@@ -64,7 +70,8 @@ Some of the services above process data outside the European Economic Area, in p
 
 - **Crash reports (Crashlytics)** — retained by Google for 90 days.
 - **Analytics data** — retained according to Google's retention settings for Firebase Analytics.
-- **Data collected by ad networks, Apple and Google (Game Center, Google Play Games, purchases)** — retained according to their own privacy policies.
+- **Data collected by ad networks** — retained according to their own privacy policies.
+- **Data collected by Apple and Google (accounts and purchases)** — retained according to their own privacy policies.
 - **Your messages to us** — kept as long as needed to handle your request, then deleted.
 
 ## Your Rights
